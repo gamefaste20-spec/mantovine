@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gamefaste20-spec.github.io/mantovine/sitemap.xml
